@@ -56,4 +56,4 @@ while True:
             last_block = (bx, by, bz)
             break
 
-    time.sleep(0.02)
+    time.sleep(0.03)
